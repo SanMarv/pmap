@@ -1,6 +1,6 @@
 #ifndef POOL_H
 #define POOL_H
-#include "thread.h"
+#include "custom_thread.h"
 
 typedef struct t_p {
   int size; 
@@ -11,5 +11,5 @@ typedef struct t_p {
 
 ThreadPool *createPool(int size); 
 
-void AssignRoutine(Thread *thread, void *(*callback)(void *)); 
+void assignRoutine(Thread *thread, void *(*callback)(void *), int *port); 
 #endif //POOL_H
