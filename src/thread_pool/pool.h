@@ -11,5 +11,7 @@ typedef struct t_p {
 
 ThreadPool *createPool(int size); 
 
-void assignRoutine(Thread *thread, void *(*callback)(void *), int *port); 
+void assignRoutine(Thread *thread, void *(*callback)(void *), void *port); 
+
+void freeThread(ThreadPool *pool, Thread *thread); 
 #endif //POOL_H

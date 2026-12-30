@@ -11,7 +11,7 @@ ThreadPool *createPool(int size){
   return pool; 
 }
 
-void assignRoutine(Thread *thread, void *(*callback)(void *), int *port){
+void assignRoutine(Thread *thread, void *(*callback)(void *), void *port){
   pthread_create(&thread->thread, NULL, callback, port); 
   thread->available = 0; 
   return;
